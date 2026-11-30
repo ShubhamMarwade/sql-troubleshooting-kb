@@ -54,7 +54,7 @@ sql-troubleshooting-kb/
 Needs Python 3.9 or newer. There are no packages to install, it only uses the standard library.
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ShubhamMarwade/sql-troubleshooting-kb
 cd sql-troubleshooting-kb
 python build_kb.py
 ```
